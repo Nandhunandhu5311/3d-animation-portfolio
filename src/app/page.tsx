@@ -5,14 +5,14 @@ import About from "@/components/About";
 export default function Home() {
   return (
     <main className="bg-transparent min-h-screen text-white selection:bg-teal-500/30 selection:text-teal-200">
-      
+
       <div className="relative w-full z-0">
         <ScrollyCanvas />
       </div>
 
       <About />
       <Projects />
-      
+
       {/* Call to Action & Footer */}
       <footer className="bg-black/60 backdrop-blur-3xl border-t border-white/5 pt-24 pb-8 px-6 relative z-10 w-full overflow-hidden">
         {/* Glow effect at top of footer */}
@@ -20,7 +20,7 @@ export default function Home() {
         <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-full max-w-lg h-[200px] bg-blue-500/10 blur-[100px] rounded-full pointer-events-none" />
 
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12">
-          
+
           <div className="text-center md:text-left">
             <h2 className="text-4xl md:text-6xl font-extrabold tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-white to-white/50 mb-4">
               Let&apos;s build <br className="hidden md:block" /> something great.
@@ -29,7 +29,7 @@ export default function Home() {
               Always open to discussing new projects, creative ideas or opportunities to be part of your visions.
             </p>
           </div>
-          
+
           <div className="flex flex-col sm:flex-row md:flex-col lg:flex-row gap-6 md:gap-8 items-center flex-wrap justify-center">
             <a href="mailto:nandhunandhu1912@gmail.com" className="group relative px-8 py-4 bg-white/5 backdrop-blur-md rounded-2xl border border-white/10 hover:bg-white/10 transition-all duration-300 flex items-center gap-3 overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -50,7 +50,7 @@ export default function Home() {
 
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center mt-20 pt-8 border-t border-white/10 gap-6">
           <div className="flex gap-8">
-            <a href="https://linkedin.com/in/nandhakumar-s" target="_blank" rel="noopener noreferrer" className="text-neutral-500 hover:text-white transition-colors text-xs font-mono uppercase tracking-widest">
+            <a href="www.linkedin.com/in/nandhakumar-s-066074260" target="_blank" rel="noopener noreferrer" className="text-neutral-500 hover:text-white transition-colors text-xs font-mono uppercase tracking-widest">
               LinkedIn
             </a>
             <a href="https://github.com/Nandhunandhu5311" target="_blank" rel="noopener noreferrer" className="text-neutral-500 hover:text-white transition-colors text-xs font-mono uppercase tracking-widest">
